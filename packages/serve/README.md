@@ -33,8 +33,9 @@ npm install @pedit/serve yjs y-protocols y-websocket   # the browser client's pe
 npm install hono @hono/node-server@^2.1.6 ws          # for the Hono routes
 ```
 
-`@pedit/serve/client` needs `yjs`, `y-protocols` and `y-websocket`; `@pedit/serve/hono` needs `hono`.
-They are peers, so your app keeps one copy of Yjs.
+`@pedit/serve/client` needs `yjs`, `y-protocols` and `y-websocket`; `@pedit/serve/hono` needs `hono`
+4.13.16 or later, or 5.x. They are peers, so your app keeps one copy of Yjs. Hono 5 needs Node 22.12 or
+later.
 
 When upgrading from `@hono/node-server` 1.x, remove `@hono/node-ws` and its
 `createNodeWebSocket` / `injectWebSocket` calls. Version 2 provides `upgradeWebSocket`

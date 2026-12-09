@@ -224,6 +224,28 @@ describe('BoardView', () => {
     expect(Y.encodeStateAsUpdate(doc)).toEqual(before)
   })
 
+  it('selects a clicked node, and adds or removes one with Shift held', async () => {
+    const doc = docOf([node('a'), node('b', { x: 200 })])
+    const view = setup(doc)
+    await tick()
+    const store = storeOf(view)
+    const selected = () =>
+      store
+        .nodes()
+        .filter((n) => n.selected)
+        .map((n) => n.id)
+    const press = (id: string, shiftKey = false) =>
+      view.element
+        .querySelector(`.bf-flow__node[data-id="${id}"]`)
+        ?.dispatchEvent(new MouseEvent('mousedown', { bubbles: true, button: 0, shiftKey }))
+    press('a')
+    expect(selected()).toEqual(['a'])
+    press('b', true)
+    expect(selected()).toEqual(['a', 'b'])
+    press('b', true)
+    expect(selected()).toEqual(['a'])
+  })
+
   it('adds an edge from side to side, and not from a node to itself', async () => {
     const doc = docOf([node('a'), node('b', { x: 200 })])
     const view = setup(doc)

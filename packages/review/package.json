@@ -37,9 +37,9 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@barefootjs/client": "0.40.2",
-    "@barefootjs/jsx": "0.40.2",
-    "@barefootjs/vite": "0.40.2",
+    "@barefootjs/client": "0.43.0",
+    "@barefootjs/jsx": "0.43.0",
+    "@barefootjs/vite": "0.43.0",
     "@codemirror/commands": "^6.11.1",
     "@codemirror/state": "^6.7.6",
     "@codemirror/view": "^6.43.15",
