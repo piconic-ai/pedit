@@ -38,14 +38,14 @@ importers:
   review:
     devDependencies:
       '@barefootjs/client':
-        specifier: 0.40.2
-        version: 0.40.2(@barefootjs/jsx@0.40.2)
+        specifier: 0.43.0
+        version: 0.43.0(@barefootjs/jsx@0.43.0)
       '@barefootjs/jsx':
-        specifier: 0.40.2
-        version: 0.40.2(@barefootjs/client@0.40.2)(typescript@5.9.3)
+        specifier: 0.43.0
+        version: 0.43.0(@barefootjs/client@0.43.0)(typescript@5.9.3)
       '@barefootjs/vite':
-        specifier: 0.40.2
-        version: 0.40.2(@barefootjs/jsx@0.40.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(yaml@2.9.1))
+        specifier: 0.43.0
+        version: 0.43.0(@barefootjs/jsx@0.43.0)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(yaml@2.9.1))
       '@codemirror/commands':
         specifier: ^6.11.1
         version: 6.11.1
@@ -113,11 +113,11 @@ importers:
   web:
     dependencies:
       '@barefootjs/client':
-        specifier: 0.40.2
-        version: 0.40.2(@barefootjs/jsx@0.40.2)
+        specifier: 0.43.0
+        version: 0.43.0(@barefootjs/jsx@0.43.0)
       '@barefootjs/xyflow':
-        specifier: 0.40.2
-        version: 0.40.2(@barefootjs/client@0.40.2)(@barefootjs/jsx@0.40.2)
+        specifier: 0.43.0
+        version: 0.43.0(@barefootjs/client@0.43.0)(@barefootjs/jsx@0.43.0)
       '@catppuccin/codemirror':
         specifier: ^1.0.3
         version: 1.0.3
@@ -195,14 +195,14 @@ importers:
         version: 13.6.33
     devDependencies:
       '@barefootjs/jsx':
-        specifier: 0.40.2
-        version: 0.40.2(@barefootjs/client@0.40.2)(typescript@5.9.3)
+        specifier: 0.43.0
+        version: 0.43.0(@barefootjs/client@0.43.0)(typescript@5.9.3)
       '@barefootjs/test':
-        specifier: 0.40.2
-        version: 0.40.2(@barefootjs/client@0.40.2)(typescript@5.9.3)
+        specifier: 0.43.0
+        version: 0.43.0(@barefootjs/client@0.43.0)(typescript@5.9.3)
       '@barefootjs/vite':
-        specifier: 0.40.2
-        version: 0.40.2(@barefootjs/jsx@0.40.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(yaml@2.9.1))
+        specifier: 0.43.0
+        version: 0.43.0(@barefootjs/jsx@0.43.0)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(yaml@2.9.1))
       '@types/jsdom':
         specifier: ^30.0.0
         version: 30.0.0
@@ -243,34 +243,34 @@ packages:
     resolution: {integrity: sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==}
     engines: {node: '>=6.9.0'}
 
-  '@barefootjs/client@0.40.2':
-    resolution: {integrity: sha512-6Txe+sFktONbw+SOzK4SAnRmDzHSvTib82d25nYHsBMzjPeAl/+FTrG1UGWnoH/SXTaBLuI0OZmVR41sn1rMLA==}
+  '@barefootjs/client@0.43.0':
+    resolution: {integrity: sha512-Yev1l2MC6gCLNk/Yz5QFxE8VKSuhozZMmubNHNBUzQMi5E3a1B4x7OmO0aJsNW+2QuPyFuDarYdpc1yqx4t8Pw==}
     peerDependencies:
       '@barefootjs/jsx': '>=0.2.0'
     peerDependenciesMeta:
       '@barefootjs/jsx':
         optional: true
 
-  '@barefootjs/jsx@0.40.2':
-    resolution: {integrity: sha512-XS7xemrxJJFJk2vgBWoRpy3WMVIJdEH1XaRclZFa033YcGYFRzEuEmJG4q+89/8SrEQwBxJaf4HzT/32GLNwMA==}
+  '@barefootjs/jsx@0.43.0':
+    resolution: {integrity: sha512-GX/h3aImiKuE4xert1gOr0cV1GUz9mpCvd7gzZVVtWq7AU2PnI29HyvJAY5Cjbt1yjMuWHpgSBNYJz9WZruB+g==}
     peerDependencies:
       '@barefootjs/client': '>=0.2.0'
       typescript: ^5.0.0
 
-  '@barefootjs/shared@0.40.2':
-    resolution: {integrity: sha512-ILscafczgk8igBIBhyZqfEDq64LclUBUxSFEX0gdhXdcASHYtJnfe3hZKSCVac6Fjqaohm3R2R9kDaZWd3v3zw==}
+  '@barefootjs/shared@0.43.0':
+    resolution: {integrity: sha512-7h+7ToJOUCnz5+OSBmdRXBSS3492Y1mZN2t41Aivm5m44zoeGI5DwJoNO6u5At7Or9AtuK13jMThA3+xFLx9xg==}
 
-  '@barefootjs/test@0.40.2':
-    resolution: {integrity: sha512-0hAEk/SFNC9m/YWoZiUBIG6hyOchVd2vEsfy87Kt9vVcG3L7LbgaMWCx/ii6t+/PaioaO4+kr79y2s3CiTmDFg==}
+  '@barefootjs/test@0.43.0':
+    resolution: {integrity: sha512-bl/ES2laNcZ9JUUoTRRyRKA1U0fAu8foGj9YQNXcsO6jyK+W+Dl3eV43zgdWXUtXC1uW+kf2MQIE4W8DWCh37w==}
 
-  '@barefootjs/vite@0.40.2':
-    resolution: {integrity: sha512-1hoJjHg4WMZ+O5deo3cUQw355KrO+MFRcxvyDEcMmihDuw06GpCqDY/Vgj4G+90mTuSthm4Ph4DH1Kz7DJFTLg==}
+  '@barefootjs/vite@0.43.0':
+    resolution: {integrity: sha512-qoXFHS659ni/EZka2WRcBpR2769NbQ3e1A9vvD8+UKHnRw1sidhzNfoO+khi1AK3FBBbFpenBxSPzExYJHFR8g==}
     peerDependencies:
       '@barefootjs/jsx': '>=0.2.0'
       vite: ^6.0.0 || ^7.0.0 || ^8.0.0
 
-  '@barefootjs/xyflow@0.40.2':
-    resolution: {integrity: sha512-APO903HvQPgN0UBDQ7huyfqzODhO23QKM8fgrnM5oEhQ6wGgGbEgZz/5m6stFid0hbVoXgU2aOxfhigpAqz8jw==}
+  '@barefootjs/xyflow@0.43.0':
+    resolution: {integrity: sha512-Z1VmhQGpRFejfBCy1PHx78nC3n03cyqX5Fs7vYMpCDgGdKAmb7576GH3nmu2iNoS5uEi+TUR1hipziCeJTaSCQ==}
     peerDependencies:
       '@barefootjs/client': '>=0.2.0'
       '@barefootjs/jsx': '>=0.2.0'
@@ -1969,37 +1969,37 @@ snapshots:
 
   '@babel/runtime@7.29.7': {}
 
-  '@barefootjs/client@0.40.2(@barefootjs/jsx@0.40.2)':
+  '@barefootjs/client@0.43.0(@barefootjs/jsx@0.43.0)':
     dependencies:
-      '@barefootjs/shared': 0.40.2
+      '@barefootjs/shared': 0.43.0
     optionalDependencies:
-      '@barefootjs/jsx': 0.40.2(@barefootjs/client@0.40.2)(typescript@5.9.3)
+      '@barefootjs/jsx': 0.43.0(@barefootjs/client@0.43.0)(typescript@5.9.3)
 
-  '@barefootjs/jsx@0.40.2(@barefootjs/client@0.40.2)(typescript@5.9.3)':
+  '@barefootjs/jsx@0.43.0(@barefootjs/client@0.43.0)(typescript@5.9.3)':
     dependencies:
-      '@barefootjs/client': 0.40.2(@barefootjs/jsx@0.40.2)
-      '@barefootjs/shared': 0.40.2
+      '@barefootjs/client': 0.43.0(@barefootjs/jsx@0.43.0)
+      '@barefootjs/shared': 0.43.0
       typescript: 5.9.3
 
-  '@barefootjs/shared@0.40.2': {}
+  '@barefootjs/shared@0.43.0': {}
 
-  '@barefootjs/test@0.40.2(@barefootjs/client@0.40.2)(typescript@5.9.3)':
+  '@barefootjs/test@0.43.0(@barefootjs/client@0.43.0)(typescript@5.9.3)':
     dependencies:
-      '@barefootjs/jsx': 0.40.2(@barefootjs/client@0.40.2)(typescript@5.9.3)
+      '@barefootjs/jsx': 0.43.0(@barefootjs/client@0.43.0)(typescript@5.9.3)
     transitivePeerDependencies:
       - '@barefootjs/client'
       - typescript
 
-  '@barefootjs/vite@0.40.2(@barefootjs/jsx@0.40.2)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@barefootjs/vite@0.43.0(@barefootjs/jsx@0.43.0)(vite@8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
-      '@barefootjs/jsx': 0.40.2(@barefootjs/client@0.40.2)(typescript@5.9.3)
-      '@barefootjs/shared': 0.40.2
+      '@barefootjs/jsx': 0.43.0(@barefootjs/client@0.43.0)(typescript@5.9.3)
+      '@barefootjs/shared': 0.43.0
       vite: 8.3.5(@types/node@26.6.6)(esbuild@0.28.2)(yaml@2.9.1)
 
-  '@barefootjs/xyflow@0.40.2(@barefootjs/client@0.40.2)(@barefootjs/jsx@0.40.2)':
+  '@barefootjs/xyflow@0.43.0(@barefootjs/client@0.43.0)(@barefootjs/jsx@0.43.0)':
     dependencies:
-      '@barefootjs/client': 0.40.2(@barefootjs/jsx@0.40.2)
-      '@barefootjs/jsx': 0.40.2(@barefootjs/client@0.40.2)(typescript@5.9.3)
+      '@barefootjs/client': 0.43.0(@barefootjs/jsx@0.43.0)
+      '@barefootjs/jsx': 0.43.0(@barefootjs/client@0.43.0)(typescript@5.9.3)
       '@xyflow/system': 0.0.76
 
   '@biomejs/biome@2.6.4':
