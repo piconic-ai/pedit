@@ -16,7 +16,7 @@
     "@hono/node-server": "^2.1.6",
     "@pedit/serve": "^0.6.0",
     "codemirror": "^6.0.1",
-    "hono": "^4.9.0",
+    "hono": "^5.0.0",
     "ws": "^8.18.0",
     "y-codemirror.next": "^0.3.5",
     "y-protocols": "^1.0.7",

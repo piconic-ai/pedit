@@ -87,7 +87,7 @@ importers:
     devDependencies:
       '@hono/node-server':
         specifier: ^2.1.6
-        version: 2.1.6(hono@4.13.16)
+        version: 2.1.6(hono@5.0.0)
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.6
@@ -95,8 +95,8 @@ importers:
         specifier: ^8.18.1
         version: 8.18.2
       hono:
-        specifier: ^4.13.16
-        version: 4.13.16
+        specifier: ^5.0.0
+        version: 5.0.0
       ws:
         specifier: ^8.22.1
         version: 8.22.1
@@ -219,8 +219,8 @@ importers:
         specifier: workspace:^
         version: link:../protocol
       hono:
-        specifier: ^4.13.16
-        version: 4.13.16
+        specifier: ^5.0.0
+        version: 5.0.0
     devDependencies:
       '@cloudflare/vitest-pool-workers':
         specifier: ^0.23.0
@@ -1472,9 +1472,9 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hono@4.13.16:
-    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.0:
+    resolution: {integrity: sha512-+EP4+PFiq78pifh+iQKBQFkavoP37i+ZAPaV1cVdU+fpBRe25Sp1M2pwZb01Ixt5d3GL5Hndtv9V9pGHgw7hxw==}
+    engines: {node: '>=22.12.0'}
 
   html-encoding-sniffer@7.0.0:
     resolution: {integrity: sha512-UikN5yr7xsCDAq87Or5or0PAlD3HJJOKVzM05az588WnpDJ4Ux7a2A53Qi6gofGg2/EtvF/H4hCi/TXfCW4Y6w==}
@@ -2571,9 +2571,9 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@hono/node-server@2.1.6(hono@4.13.16)':
+  '@hono/node-server@2.1.6(hono@5.0.0)':
     dependencies:
-      hono: 4.13.16
+      hono: 5.0.0
 
   '@img/colour@1.1.0': {}
 
@@ -3195,7 +3195,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono@4.13.16: {}
+  hono@5.0.0: {}
 
   html-encoding-sniffer@7.0.0:
     dependencies:
