@@ -1,7 +1,7 @@
 import { createContext, createEffect, createRoot, untrack } from '@barefootjs/client'
 import { render } from '@barefootjs/client/runtime'
 import type { EdgeBase, FlowStore, NodeBase } from '@barefootjs/xyflow'
-import { initNodeResizer, setupNodeSelection } from '@barefootjs/xyflow'
+import { initNodeResizer } from '@barefootjs/xyflow'
 import { defaultKeymap } from '@codemirror/commands'
 import { markdown } from '@codemirror/lang-markdown'
 import { defaultHighlightStyle, syntaxHighlighting } from '@codemirror/language'
@@ -732,17 +732,14 @@ export class BoardView {
   }
 
   /**
-   * Makes a node's element selectable, with resize handles shown while it is
-   * selected. The body calls it once mounted, inside xyflow's node element.
+   * Gives a node's element resize handles, shown while it is selected. The
+   * body calls it once mounted, inside xyflow's node element.
    */
   attachNode(body: HTMLElement, id: string): void {
     queueMicrotask(() => {
       const store = this.#store
       const wrapper = body.closest<HTMLElement>('.bf-flow__node')
       if (!store || !wrapper || this.#resizers.has(id)) return
-      // Click to select: the JSX NodeWrapper of @barefootjs/xyflow 0.39 does
-      // not wire this up, though its docs say the node wrapper does.
-      setupNodeSelection(wrapper, id, store)
       this.#resizers.set(
         id,
         initNodeResizer(wrapper, id, store, {
