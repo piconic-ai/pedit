@@ -14,10 +14,10 @@
   },
   "dependencies": {
     "@pedit/protocol": "workspace:^",
-    "hono": "^5.0.0"
+    "hono": "^5.0.2"
   },
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "^0.23.0",
-    "wrangler": "^4.156.1"
+    "wrangler": "^4.173.1"
   }
 }
