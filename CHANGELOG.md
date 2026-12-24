@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.8.8](https://github.com/piconic-ai/pedit/compare/v0.8.7...v0.8.8) - 2026-12-24
+
+### Changes
+- Build pedit with Go 1.27.5 and golang.org/x/net 0.64.0 by @kfly8 in https://github.com/piconic-ai/pedit/pull/566
+- ci(pullfrog): review with GPT Astra, at a high effort by @kfly8 in https://github.com/piconic-ai/pedit/pull/565
+
 ## [v0.8.7](https://github.com/piconic-ai/pedit/compare/v0.8.6...v0.8.7) - 2026-12-09
 
 ### Changes
