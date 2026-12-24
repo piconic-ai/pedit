@@ -27,7 +27,7 @@ jobs:
         with:
           fetch-depth: 1
       - name: Run agent
-        uses: pullfrog/pullfrog@8d51c15b11db058894ef609a7c1ca3d1eb1a1d97 # v0.1.111
+        uses: pullfrog/pullfrog@4aeccc0c8870c753276f7abe6a646b3cec818780 # v0.1.193
         with:
           prompt: ${{ inputs.prompt }}
           # One of Pullfrog's own names, which follow the latest version of a tier. `effort` did not apply to
